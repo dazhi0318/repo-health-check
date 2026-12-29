@@ -6,7 +6,7 @@
 
 - 检查 README 是否存在及质量
 - 检查是否有 License
-- 检查最近提交活跃度
+- 检查最近提交活跃度情况
 - 统计 Issue 与 PR 情况
 - 检查是否有 CONTRIBUTING / SECURITY 等维护文档
 - 生成清晰的健康报告
